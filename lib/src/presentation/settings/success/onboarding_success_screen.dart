@@ -43,17 +43,20 @@ class OnboardingSuccessPage extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           SizedBox(height: extraBigBetweenFields),
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text('Success!', style: textTheme.titleLarge),
-              SizedBox(height: minorMargin),
-              Text(
-                "All set! YOUR company's information has been\nsuccessfully submitted. We're ready to move\nforward with your invoice!",
-                textAlign: TextAlign.start,
-                style: textTheme.bodyLarge?.copyWith(color: Colors.grey[700]),
-              ),
-            ],
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: regularMargin),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('Success!', style: textTheme.titleLarge),
+                SizedBox(height: minorMargin),
+                Text(
+                  "All set! YOUR company's information has been successfully submitted. We're ready to move forward with your invoice!",
+                  textAlign: TextAlign.start,
+                  style: textTheme.bodyLarge?.copyWith(color: Colors.grey[700]),
+                ),
+              ],
+            ),
           ),
           SizedBox(height: extraBigBetweenFields),
           Container(
